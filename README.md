@@ -1,16 +1,24 @@
-## Hi there 👋
+# Rafael Gimeno
 
-<!--
-**rafgim2/rafgim2** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Pianist · Composer · Primary school teacher · Educational and musical web app creator**
 
-Here are some ideas to get you started:
+Based in Valencia, Spain. My work connects piano performance, original composition, music technology and classroom learning. I design interactive browser applications for piano and MIDI, educational games and AI-assisted teaching tools.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Selected public projects
+
+- [DreamTouch](https://rafgim2.github.io/dreamtouch/) — Interactive piano and musical practice.
+- [Piano Dreams Web Apps](https://rafgim2.github.io/DREAMWEBAPPS/) — Piano and MIDI web applications.
+- [ClassTrivial](https://classtrivial.web.app/) — Classroom quiz competition with teacher-created or AI-generated questions.
+- [Project portfolio](https://rafgim2.github.io/portfolio-media/perfil/en.html) — Music technology and educational projects, including MultiFast, MultiFrost, Mazo Flash and Rebote Flip.
+
+## Music
+
+I compose and perform original piano music, including the solo piano collection *Dreams*. Discover my recordings, videos and sheet music via my official website.
+
+[Official website](https://www.rafaelgimeno.com/) · [YouTube](https://www.youtube.com/@rafgim) · [Spotify](https://open.spotify.com/artist/4adnwjVkjl32HzzCO4eS1n) · [Apple Music](https://music.apple.com/es/artist/rafael-gimeno/1449815118)
+
+---
+
+## En español
+
+Soy pianista, compositor y maestro de primaria en Valencia. Creo aplicaciones de piano y MIDI, juegos educativos y herramientas interactivas para el aula, combinando música, educación y tecnología. Puedes consultar mis proyectos, mis composiciones y mis partituras en mi [web oficial](https://www.rafaelgimeno.com/es) y en mi [perfil profesional](https://rafgim2.github.io/portfolio-media/perfil/).
