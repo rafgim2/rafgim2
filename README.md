@@ -10,7 +10,7 @@ Based in Valencia, Spain. My work connects piano performance, original compositi
 - [Piano Dreams Web Apps](https://rafgim2.github.io/DREAMWEBAPPS/) — Piano and MIDI web applications.
 - [ClassTrivial](https://classtrivial.web.app/) — Classroom quiz competition with teacher-created or AI-generated questions.
 - [MultiMusic (Nova + Clásico)](https://rafgim2.github.io/multimusic-nova/) — Multiplication, musical note recognition and musical memory challenges in two versions of the same game.
-- [NodeLink](https://rafgim2.github.io/nota-portal/) — Match treble and bass clef notes, note names and piano keys by dragging tiles (Spanish and Chinese).
+- [Note Link](https://rafgim2.github.io/nota-portal/) — Match treble and bass clef notes, note names and piano keys by dragging tiles (Spanish and Chinese).
 - [Project portfolio](https://rafgim2.github.io/portfolio-media/perfil/en.html) — Music technology and educational projects, including MultiFast, MultiFrost, Mazo Flash and Rebote Flip.
 
 ## Music
